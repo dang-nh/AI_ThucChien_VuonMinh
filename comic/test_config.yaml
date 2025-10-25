@@ -1,0 +1,33 @@
+pages:
+  - page: 0
+    title: "Character Sheet"
+    is_character_sheet: true
+    panels:
+      - panel: 1
+        scene_focus: "Character design reference sheet showing An and Grandpa Lam"
+        setting: "Clean white background, professional character design layout"
+        action_mood: "Standing poses, showing personality and key features clearly"
+        camera: "straight-on character design view, full body and portrait views"
+        lighting: "soft even lighting for clear visibility"
+        characters: "An: Vietnamese girl, 12 years old, shoulder-length straight black hair, bright curious eyes, light blue jacket over white shirt, jeans, sneakers, friendly smile; Grandpa Lam: Vietnamese man, 70 years old, short gray hair, thin round glasses with silver frames, warm gentle smile, wrinkles showing wisdom, beige cardigan over plaid shirt, brown trousers"
+        style: "clean cel-shading anime style character sheet, multiple angles (front, side, close-up face), consistent design, clear character features, white background, professional reference sheet"
+
+  - page: 1
+    title: "Test Scene"
+    panels:
+      - panel: 1
+        scene_focus: "An and Grandpa Lam walking together on morning street"
+        setting: "Vietnamese city street on National Day, small red flags hanging"
+        action_mood: "Peaceful morning walk, An curious"
+        camera: "medium two-shot, eye-level"
+        lighting: "warm golden morning sunlight"
+        style: "clean cel-shading comic style, A4 vertical, no text"
+      
+      - panel: 2
+        scene_focus: "An excited looking at parade"
+        setting: "Ba Dinh Square with military parade in background"
+        action_mood: "Excited, inspired, holding small red flag"
+        camera: "medium close-up on An"
+        lighting: "bright sunlight"
+        style: "clean cel-shading comic style, A4 vertical, no text"
+

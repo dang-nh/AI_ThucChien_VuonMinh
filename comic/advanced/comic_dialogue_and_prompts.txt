@@ -1,0 +1,123 @@
+[Character Bible — nhất quán nhân vật]
+1) An — bé gái Việt Nam 12 tuổi, tóc đen ngang vai, áo thun sáng màu + khoác mỏng, năng động, ánh mắt tò mò.
+2) Ông Lâm — 70 tuổi, tóc bạc ngắn, đeo kính gọng mảnh, áo sơ-mi xanh nhạt, hiền hậu.
+[Phong cách hình ảnh]
+- Truyện tranh cel-shading, đường nét sạch, ánh sáng ấm, bảng màu đỏ–vàng–xanh dịu.
+- Khổ A4 dọc, 300dpi; không vẽ chữ trong ảnh (speech balloon sẽ đặt ở khâu dàn trang).
+- Nhất quán nhân vật: luôn giữ đặc điểm trên (tóc, trang phục, kính, vóc dáng).
+
+TIÊU ĐỀ: HÀNH TRÌNH 80 NĂM – LÁ CỜ TRONG TIM
+PHỤ ĐỀ: Truyện tranh về các hoạt động kỷ niệm 80 năm Quốc khánh 2/9
+
+THÔNG ĐIỆP CHÍNH: Tự hào 80 năm — hiểu, gìn giữ và tiếp nối giá trị “Độc lập – Tự do – Hạnh phúc”.
+
+TRANG 1 (Bìa)
+- Minh họa: An & Ông trước nền cờ đỏ sao vàng, pháo hoa nhẹ, không khí hân hoan.
+- Text bìa: (đặt bằng dàn trang) Tựa + tên đội.
+
+TRANG 2
+P1: Narration: “Sáng 2/9, thành phố bừng lên sắc cờ.”
+P2: An: “Ông ơi, hôm nay đặc biệt quá!” — Ông: “80 năm rồi, mỗi dịp 2/9 ông lại bồi hồi…”
+P3: Narration: “Khắp nơi sẵn sàng cho lễ kỷ niệm trang trọng.”
+
+TRANG 3
+P1: Quảng trường trang nghiêm, nghi thức chào cờ (không mô tả chi tiết nghi lễ).
+P2: Các khối diễu hành hùng tráng đi qua.
+P3: Đám đông vẫy cờ, không khí tự hào.
+
+TRANG 4 (Triển lãm)
+P1: An xem timeline lịch sử.
+P2: Ông kể kỷ niệm, chỉ vào hiện vật.
+P3: Khu tương tác/bản đồ số.
+P4: An ghi chú điều tâm đắc.
+
+TRANG 5 (Cộng đồng)
+P1: Thăm hỏi người có công.
+P2: Thanh niên tình nguyện.
+P3: Hiến máu/thiện nguyện.
+P4: Trồng cây/vệ sinh phố phường.
+
+TRANG 6 (Đêm 1/9 & truyền hình)
+P1: Sân khấu concert rực rỡ.
+P2: Cả nhà xem truyền hình trực tiếp.
+P3: Hàng xóm cùng xem ngoài trời.
+
+TRANG 7 (Kết)
+P1: An viết nhật ký: “Độc lập – Tự do – Hạnh phúc là lời hẹn với tương lai…”
+P2: Bình minh, lá cờ.
+P3: An & Ông nắm tay, mỉm cười.
+
+TRANG 8 (Credits)
+- Chỗ trống điền thông tin đội, cảm ơn.
+
+[Image Generation — OpenAI-compatible Images API (model: imagen-4)]
+Mẫu cURL:
+curl https://api.thucchien.ai/v1/images/generations   -H "Authorization: Bearer $AI_KEY" -H "Content-Type: application/json"   -d '{
+    "model": "imagen-4",
+    "prompt": "<NỘI DUNG PROMPT>",
+    "size": "1024x1536"  // A4 tỉ lệ gần 2:3, có thể upscale khi dàn trang
+  }' --output output.png
+
+[Prompts theo panel — giữ nhất quán nhân vật (tham chiếu Character Bible)]
+COVER:
+"Two Vietnamese characters, a 12-year-old girl (An) and her 70-year-old grandpa (Lam) standing together in front of a waving red flag with a yellow star; celebratory yet warm ambience, subtle fireworks bokeh, clean cel-shading, A4 vertical composition, studio-quality lighting, no text."
+
+T2.P1:
+"Early morning Vietnamese city street on National Day; rows of small red flags with yellow stars along balconies; warm sunlight; clean cel-shading; gentle crowd; A4 vertical; no text."
+
+T2.P2:
+"An (12, shoulder-length black hair) and Grandpa Lam (70, glasses, light-blue shirt) talking while walking; close-up friendly expressions; city background with flags; cel-shading; A4; no text."
+
+T2.P3:
+"Wide establishing shot of preparations for a national celebration in a Vietnamese square; banners, flowers; respectful tone; cel-shading; A4; no text."
+
+T3.P1:
+"Formal square with flag-raising ceremony atmosphere (respectful, ceremonial), crowd in neat formation; national vibe; cel-shading; A4; no text."
+
+T3.P2:
+"Parade formations passing in orderly lines along a wide avenue; dynamic motion yet respectful; cel-shading; A4; no text."
+
+T3.P3:
+"Cheering citizens waving small paper flags; close-up joyful faces; confetti hints; cel-shading; A4; no text."
+
+T4.P1:
+"Indoor exhibition hall; timeline panels on walls; An taking notes; soft warm light; cel-shading; A4; no text."
+
+T4.P2:
+"Grandpa pointing at a historical artifact in a glass case; An listening; cel-shading; A4; no text."
+
+T4.P3:
+"Interactive digital map kiosk with visitors; modern design; cel-shading; A4; no text."
+
+T4.P4:
+"Close-up of An's notebook with doodles of flags and short bullets (no legible text), An smiling; cel-shading; A4; no text."
+
+T5.P1:
+"Community visit to honor people who contributed to the nation; warm respectful interior; cel-shading; A4; no text."
+
+T5.P2:
+"Young volunteers organizing community activities; vests, smiles; cel-shading; A4; no text."
+
+T5.P3:
+"Blood donation/charity scene respectful and positive; staff and volunteers; cel-shading; A4; no text."
+
+T5.P4:
+"Street cleanup/tree planting by citizens; greenery; cel-shading; A4; no text."
+
+T6.P1:
+"Nighttime concert stage with vibrant lights and performers (generic, no specific artists); national celebration theme; cel-shading; A4; no text."
+
+T6.P2:
+"Family sitting together at home watching TV broadcast of the celebration; cozy warm light; cel-shading; A4; no text."
+
+T6.P3:
+"Neighbors watching an outdoor screen together; string lights; friendly mood; cel-shading; A4; no text."
+
+T7.P1:
+"An writing in a diary on a desk; soft morning light; cel-shading; A4; no text."
+
+T7.P2:
+"Sunrise with a flag on a quiet street; poetic; cel-shading; A4; no text."
+
+T7.P3:
+"An and Grandpa walking hand-in-hand, smiling; city park path; cel-shading; A4; no text."

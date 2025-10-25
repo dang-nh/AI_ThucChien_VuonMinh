@@ -1,0 +1,178 @@
+# ==============================================================================
+# CONFIG TRUYỆN TRANH: "HÀNH TRÌNH 80 NĂM – GIEO MẦM ĐỘC LẬP"
+# PHIÊN BẢN TỐI ƯU HÓA THEO YÊU CẦU ĐỀ BÀI
+# ==============================================================================
+
+# --- THIẾT LẬP CHUNG (ÁP DỤNG CHO TOÀN BỘ TRUYỆN) ---
+character_tokens:
+  An_H80N: "An, một cô bé Việt Nam 12 tuổi, tóc đen ngang vai buộc đuôi ngựa gọn gàng, mắt sáng thông minh. Mặc áo thun trắng có hình mầm cây xanh và khoác áo sơ mi ca-rô mỏng. Luôn đeo một chiếc ba lô nhỏ."
+  GrandpaLam_H80N: "Ông Lâm, một người đàn ông Việt Nam 70 tuổi, tóc bạc, gương mặt phúc hậu và có nhiều nếp nhăn của thời gian. Đeo kính gọng đồi mồi. Mặc áo sơ mi màu be giản dị. Dáng đi khoan thai, ánh mắt ấm áp."
+
+master_style: "Phong cách truyện tranh hiện đại, nét vẽ sạch sẽ, màu sắc trong trẻo theo phong cách cel-shading. Hậu cảnh được vẽ chi tiết, giàu không khí, lấy cảm hứng từ những khung cảnh đời thực của Việt Nam. Bảng màu chủ đạo là các tông màu ấm (vàng nắng, đỏ cờ, nâu đất) và các sắc xanh của hy vọng. Bố cục điện ảnh, khổ A4 dọc, không chứa văn bản."
+
+# --- NỘI DUNG TRUYỆN ---
+title: "HÀNH TRÌNH 80 NĂM – GIEO MẦM ĐỘC LẬP"
+subtitle: "Truyện tranh kỷ niệm 80 năm Quốc khánh 2/9, lấy cảm hứng từ các hoạt động trên cả nước."
+message: "Di sản không chỉ là để tưởng nhớ, mà là để tiếp nối."
+
+pages:
+  - page: 0
+    title: "Character Sheet (Trang Thiết Kế Nhân Vật)"
+    is_character_sheet: true
+    panels:
+      - panel: 1
+        scene_focus: "Bảng tham chiếu thiết kế nhân vật chuyên nghiệp, cực kỳ chi tiết cho An và Ông Lâm."
+        setting: "Nền trắng sạch sẽ, bố cục trình bày nhân vật với nhiều góc nhìn và biểu cảm."
+        action_mood: "Trình bày rõ ràng các đặc điểm nhân vật để đảm bảo tính nhất quán tuyệt đối."
+        camera: "Góc nhìn của bảng thiết kế: chính diện, cạnh bên, 3/4, cận cảnh chi tiết khuôn mặt và các biểu cảm (vui, tò mò, trầm ngâm, tự hào)."
+        lighting: "Ánh sáng studio đều và mềm mại."
+        characters: "{{An_H80N}}. {{GrandpaLam_H80N}}."
+        style: "Bảng thiết kế nhân vật chuyên nghiệp, nhiều góc độ, nền trắng, chi tiết cực cao, có kèm bảng màu và các phụ kiện đặc trưng (ba lô của An, cặp kính của ông)."
+
+  - page: 1
+    title: "Trang Bìa"
+    is_cover: true
+    panels:
+      - panel: 1
+        scene_focus: "An_H80N và GrandpaLam_H80N cùng nhau tưới nước cho một cây non đang vươn mình mạnh mẽ."
+        setting: "Hậu cảnh là hình ảnh lá cờ Việt Nam được cách điệu hòa vào nền trời bình minh rực rỡ, tượng trưng cho một khởi đầu mới."
+        action_mood: "Trang trọng, ấm áp và tràn đầy hy vọng. Biểu cảm của hai nhân vật ánh lên niềm tin vào tương lai."
+        camera: "Trung cảnh, góc máy hơi thấp hướng lên, tôn vinh hành động 'gieo mầm'."
+        lighting: "Ánh sáng bình minh vàng ấm, chiếu rọi vào hai ông cháu và mầm cây."
+        consistency_notes: "An và Ông Lâm phải khớp hoàn toàn với thiết kế ở Trang 0."
+        style: "{{master_style}} Bìa truyện tranh chất lượng cao, tiêu đề có thể được thêm sau."
+
+  - page: 2
+    title: "Ký Ức Trong Tim"
+    narration: "Sáng 2/9, trong căn nhà nhỏ, một câu chuyện lớn được bắt đầu từ những kỷ vật xưa cũ."
+    panels:
+      - panel: 1
+        scene_focus: "Cận cảnh đôi bàn tay nhăn nheo của GrandpaLam_H80N đang nhẹ nhàng mở một hộp gỗ cũ."
+        setting: "Trong hộp là một tấm huân chương và một bức ảnh đen trắng đã ngả màu về đoàn người tại Quảng trường Ba Đình năm 1945."
+        action_mood: "Trân trọng, hoài niệm và tĩnh lặng."
+        camera: "Cận cảnh tập trung vào đôi tay và kỷ vật."
+        lighting: "Ánh sáng dịu nhẹ buổi sáng chiếu qua cửa sổ."
+        style: "{{master_style}}"
+      - panel: 2
+        scene_focus: "An_H80N tò mò đứng bên cạnh, nhìn vào các kỷ vật với ánh mắt chăm chú."
+        setting: "Phòng khách giản dị, có treo cờ Tổ quốc."
+        action_mood: "An tò mò, Ông Lâm trầm ngâm kể chuyện. Có sự kết nối giữa hai thế hệ."
+        camera: "Trung cảnh hai ông cháu, ngang tầm mắt."
+        lighting: "Ánh sáng buổi sáng ấm áp."
+        consistency_notes: "An và Ông Lâm phải khớp hoàn toàn với thiết kế ở Trang 0."
+        style: "{{master_style}}"
+      - panel: 3
+        scene_focus: "Hai ông cháu cùng nhìn ra ngoài cửa sổ, nơi đường phố đã rợp bóng cờ hoa."
+        setting: "Khung cảnh thành phố nhìn từ cửa sổ, cờ đỏ sao vàng bay phấp phới trên các mái nhà."
+        action_mood: "Sự chuyển tiếp từ ký ức cá nhân đến không khí chung của dân tộc."
+        camera: "Góc nhìn từ sau lưng hai nhân vật, hướng ra ngoài."
+        lighting: "Ánh sáng rực rỡ của ngày lễ."
+        style: "{{master_style}}"
+
+  - page: 3
+    title: "Đất Nước Trọn Niềm Vui"
+    narration: "Không chỉ ở Thủ đô, niềm vui và lòng tự hào lan tỏa khắp mọi miền Tổ quốc."
+    panels:
+      - panel: 1
+        scene_focus: "Một màn hình TV lớn đang chiếu chương trình đặc biệt về ngày Quốc Khánh."
+        setting: "TV đang chiếu cảnh đồng bào các dân tộc thiểu số ở vùng cao Hà Giang trong trang phục sặc sỡ đang múa hát mừng lễ."
+        action_mood: "Rộn ràng, đa dạng văn hóa, tự hào."
+        camera: "Cận cảnh màn hình TV, có thể thấy một phần phòng khách ở viền ảnh."
+        style: "{{master_style}}"
+      - panel: 2
+        scene_focus: "TV chuyển cảnh sang những người lính hải quân trên đảo Trường Sa."
+        setting: "Những người lính trẻ trang nghiêm làm lễ chào cờ bên cột mốc chủ quyền, phía sau là biển xanh và cờ Tổ quốc bay trong gió."
+        action_mood: "Trang nghiêm, kiên định, thiêng liêng."
+        camera: "Hình ảnh trên TV, góc máy hùng tráng."
+        style: "{{master_style}}"
+      - panel: 3
+        scene_focus: "An_H80N và GrandpaLam_H80N ngồi xem TV, gương mặt ông đầy xúc động, còn An thì vô cùng ấn tượng."
+        setting: "Phòng sinh hoạt cộng đồng hoặc tại nhà, có thêm vài người hàng xóm cùng xem."
+        action_mood: "Sự đồng cảm, kết nối và tự hào dân tộc được chia sẻ."
+        camera: "Trung cảnh tập trung vào biểu cảm của hai nhân vật chính."
+        consistency_notes: "An và Ông Lâm phải khớp hoàn toàn với thiết kế ở Trang 0."
+        style: "{{master_style}}"
+
+  - page: 4
+    title: "Gieo Mầm Tương Lai"
+    narration: "Để kỷ niệm ngày lễ, mọi người cùng tham gia 'Tết trồng cây Đời đời nhớ ơn Bác' – một hành động nhỏ cho tương lai lớn."
+    panels:
+      - panel: 1
+        scene_focus: "GrandpaLam_H80N và An_H80N tham gia ngày hội trồng cây tại công viên."
+        setting: "Công viên rộn ràng, có nhiều gia đình, thanh niên tình nguyện đang đào đất, trồng cây."
+        action_mood: "Năng động, tích cực, tinh thần cộng đồng."
+        camera: "Góc rộng để thấy không khí chung của ngày hội."
+        consistency_notes: "An và Ông Lâm phải khớp hoàn toàn với thiết kế ở Trang 0."
+        style: "{{master_style}}"
+      - panel: 2
+        scene_focus: "Ông Lâm chỉ cho An cách đặt một cây non vào hố đất."
+        setting: "Cận cảnh hai ông cháu bên một hố đất nhỏ, tay ông chỉ dẫn, tay An đang giữ cây."
+        action_mood: "Sự truyền dạy, ân cần, thế hệ trước dìu dắt thế hệ sau."
+        camera: "Trung cảnh tập trung vào hành động của hai nhân vật."
+        consistency_notes: "An và Ông Lâm phải khớp hoàn toàn với thiết kế ở Trang 0."
+        style: "{{master_style}}"
+      - panel: 3
+        scene_focus: "Cận cảnh đôi bàn tay của ông và cháu cùng vun đất cho gốc cây."
+        setting: "Chỉ thấy hai đôi bàn tay, một già một trẻ, cùng nhau làm việc."
+        action_mood: "Biểu tượng của sự kế thừa, chung tay xây dựng."
+        camera: "Cận cảnh đặc tả đôi bàn tay và gốc cây non."
+        style: "{{master_style}}"
+      - panel: 4
+        scene_focus: "An_H80N vui vẻ treo một tấm biển gỗ nhỏ lên cọc chống cây."
+        setting: "Trên tấm biển có hình vẽ trái tim và dòng chữ 'Lớn nhanh nhé, Việt Nam!'"
+        action_mood: "Ngây thơ, hy vọng, và đầy tình yêu thương."
+        camera: "Cận cảnh vào hành động và khuôn mặt rạng rỡ của An."
+        consistency_notes: "An phải khớp hoàn toàn với thiết kế ở Trang 0. Chữ trên biển không cần rõ nét."
+        style: "{{master_style}}"
+
+  - page: 5
+    title: "Đêm Hội Non Sông"
+    narration: "Khi thành phố lên đèn, một màn trình diễn ánh sáng nghệ thuật đặc biệt thắp sáng cả bầu trời."
+    panels:
+      - panel: 1
+        scene_focus: "Một màn trình diễn drone light show hoành tráng trên bầu trời đêm."
+        setting: "Hàng trăm drone xếp thành hình bản đồ Việt Nam với ngôi sao tỏa sáng ở Thủ đô Hà Nội."
+        action_mood: "Hiện đại, tráng lệ, đầy tự hào về công nghệ và chủ quyền đất nước."
+        camera: "Góc rộng toàn cảnh từ dưới nhìn lên."
+        lighting: "Ánh sáng rực rỡ từ các drone trên nền trời đêm."
+        style: "{{master_style}}"
+      - panel: 2
+        scene_focus: "An_H80N và GrandpaLam_H80N đứng giữa biển người, ngước nhìn lên trời."
+        setting: "Quảng trường hoặc bờ hồ, xung quanh là rất nhiều người dân đang cùng chiêm ngưỡng."
+        action_mood: "Sự choáng ngợp, niềm vui sướng và cảm giác hòa mình vào khối đại đoàn kết dân tộc."
+        camera: "Trung cảnh, góc máy từ sau lưng, cho thấy hai ông cháu và đám đông cùng hướng về một phía."
+        lighting: "Ánh sáng từ màn trình diễn chiếu lên gương mặt họ."
+        consistency_notes: "An và Ông Lâm phải khớp hoàn toàn với thiết kế ở Trang 0."
+        style: "{{master_style}}"
+      - panel: 3
+        scene_focus: "Pháo hoa nở rộ trên bầu trời, kết thúc một đêm lễ hội hoàn hảo."
+        setting: "Những chùm pháo hoa rực rỡ nhiều màu sắc phía trên một công trình biểu tượng của thành phố."
+        action_mood: "Vui tươi, bùng nổ, khép lại một ngày kỷ niệm đáng nhớ."
+        camera: "Góc rộng, hùng vĩ."
+        style: "{{master_style}}"
+
+  - page: 6
+    title: "Lời Hẹn Tiếp Nối"
+    narration: "Bình minh của một ngày mới. Di sản 80 năm đã được trao tay cho thế hệ tương lai."
+    panels:
+      - panel: 1
+        scene_focus: "An_H80N đang cẩn thận viết và vẽ vào nhật ký."
+        setting: "Bàn học của An, bên cạnh là chậu cây nhỏ mà ông tặng. Trong nhật ký là hình vẽ lá cờ, cây non và pháo hoa."
+        action_mood: "Yên bình, suy tư, khắc ghi những bài học."
+        camera: "Cận cảnh cuốn nhật ký và đôi tay của An."
+        lighting: "Ánh nắng ban mai dịu nhẹ."
+        consistency_notes: "An phải khớp hoàn toàn với thiết kế ở Trang 0."
+        style: "{{master_style}}"
+      - panel: 2
+        scene_focus: "Ảnh cuối cùng: GrandpaLam_H80N và An_H80N đứng trên ban công, nhìn về phía công viên nơi họ đã trồng cây."
+        setting: "Bình minh đang lên, thành phố yên bình sau đêm hội. Xa xa có thể thấy công viên xanh mát."
+        action_mood: "Tĩnh lặng, hy vọng và sự bình yên. Ông đặt tay lên vai cháu gái, cả hai cùng nhìn về một hướng."
+        camera: "Trung cảnh từ phía sau, góc máy rộng mở về phía tương lai."
+        lighting: "Ánh bình minh vàng rực, tượng trưng cho một tương lai tươi sáng."
+        consistency_notes: "An và Ông Lâm phải khớp hoàn toàn với thiết kế ở Trang 0."
+        style: "{{master_style}}"
+
+  - page: 7
+    title: "Trang cuối"
+    is_credits: true
+    content: "Truyện tranh được thực hiện bởi Vuoươn Min ình \nCảm hứng từ các hoạt động kỷ niệm 80 năm Quốc khánh trên cả nước.\nNguồn tham khảo hình ảnh: dangcongsan.vn, baochinhphu.vn, vtv.vn"

@@ -1,0 +1,134 @@
+pages:
+  - page: 0
+    title: "Character Sheet"
+    is_character_sheet: true
+    panels:
+      - panel: 1
+        scene_focus: "Character design reference sheet showing An and Grandpa Lam"
+        setting: "Clean white background, professional character design layout"
+        action_mood: "Standing poses, showing personality and key features clearly"
+        camera: "straight-on character design view, full body and portrait views"
+        lighting: "soft even lighting for clear visibility"
+        characters: "An: Vietnamese girl, 12 years old, shoulder-length straight black hair, bright curious eyes, light blue jacket over white shirt, jeans, sneakers, friendly smile; Grandpa Lam: Vietnamese man, 70 years old, short gray hair, thin round glasses with silver frames, warm gentle smile, wrinkles showing wisdom, beige cardigan over plaid shirt, brown trousers"
+        style: "clean cel-shading anime style character sheet, multiple angles (front, side, close-up face), consistent design, clear character features, white background, professional reference sheet"
+
+  - page: 1
+    title: "Buổi Sáng Lịch Sử"
+    panels:
+      - panel: 1
+        scene_focus: "An and Grandpa Lam walking together on morning street"
+        setting: "Vietnamese city street on National Day, small red flags with yellow star hanging from buildings and lampposts"
+        action_mood: "Peaceful morning walk, An looking around with curiosity"
+        camera: "medium two-shot, eye-level, 35mm"
+        lighting: "warm golden morning sunlight, soft shadows on street"
+        style: "clean cel-shading comic style, A4 vertical, balanced composition, no text"
+      
+      - panel: 2
+        scene_focus: "Grandpa Lam pointing toward Ba Dinh Square and explaining"
+        setting: "Same street, Ba Dinh Square visible in background with people gathering"
+        action_mood: "Grandpa gesturing toward square with gentle teaching expression, An listening intently"
+        camera: "medium close-up, eye-level"
+        lighting: "warm morning light"
+        style: "clean cel-shading comic style, A4 vertical, no text"
+
+  - page: 2
+    title: "Khối Diễu Hành"
+    panels:
+      - panel: 1
+        scene_focus: "Military parade at Ba Dinh Square, soldiers marching in formation"
+        setting: "Ba Dinh Square, Hanoi, grand ceremonial event with Vietnamese flags"
+        action_mood: "Proud ceremonial atmosphere, impressive display"
+        camera: "wide shot, slightly low angle to show grandeur"
+        lighting: "bright midday sunlight, clear blue sky"
+        style: "clean cel-shading comic style, A4 vertical, dynamic composition, no text"
+      
+      - panel: 2
+        scene_focus: "An watching the parade with excitement and admiration"
+        setting: "Edge of Ba Dinh Square, crowd around An"
+        action_mood: "An's face showing excitement and inspiration, holding small red flag"
+        camera: "medium close-up on An, eye-level"
+        lighting: "bright sunlight"
+        style: "clean cel-shading comic style, A4 vertical, no text"
+
+  - page: 3
+    title: "Khởi Công Công Trình"
+    panels:
+      - panel: 1
+        scene_focus: "An and Grandpa Lam attending construction ceremony for new park"
+        setting: "Open construction site with red ribbon, banners, officials and community members gathered"
+        action_mood: "Hopeful collaborative atmosphere, community building spirit"
+        camera: "wide shot showing ceremony, slight high angle"
+        lighting: "warm afternoon light, golden hour beginning"
+        style: "clean cel-shading comic style, A4 vertical, no text"
+
+  - page: 4
+    title: "Chương Trình 80 Giờ"
+    panels:
+      - panel: 1
+        scene_focus: "An and Grandpa Lam sitting in crowd watching large outdoor screen"
+        setting: "Public square at evening, large screen showing 80-hour celebration program, crowd gathered"
+        action_mood: "Festive communal atmosphere, people captivated by program"
+        camera: "medium wide shot, eye-level showing crowd and screen"
+        lighting: "evening twilight, screen glow illuminating faces in blue tones"
+        style: "clean cel-shading comic style, A4 vertical, no text"
+      
+      - panel: 2
+        scene_focus: "Close-up of An's face full of joy and excitement"
+        setting: "Same location at evening"
+        action_mood: "An captivated by what she's watching, joyful smile, bright eyes"
+        camera: "close-up on An's face, eye-level"
+        lighting: "screen light reflecting on her face with blue-white glow"
+        style: "clean cel-shading comic style, A4 vertical, no text"
+
+  - page: 5
+    title: "Văn Hóa Nghệ Thuật"
+    panels:
+      - panel: 1
+        scene_focus: "An and Grandpa Lam watching traditional Vietnamese cultural performance"
+        setting: "Outdoor stage at night with colorful lights and lanterns, performers in ao dai dancing"
+        action_mood: "Vibrant celebratory atmosphere, An mesmerized by the performance"
+        camera: "medium shot showing An and Grandpa in foreground, stage in background, low angle"
+        lighting: "colorful stage lighting in red, yellow, gold, night atmosphere"
+        style: "clean cel-shading comic style, A4 vertical, vibrant colors, no text"
+
+  - page: 6
+    title: "Người Việt Năm Châu"
+    panels:
+      - panel: 1
+        scene_focus: "An and Grandpa Lam looking at large screen showing Vietnamese communities worldwide celebrating together"
+        setting: "Viewing screen showing split images: Vietnamese embassy abroad, community centers in different countries, all with Vietnamese flags"
+        action_mood: "Sense of unity across borders, pride and emotional connection, An feeling inspired"
+        camera: "medium shot of An and Grandpa watching screen, screen visible in background"
+        lighting: "evening light with screen glow, warm emotional atmosphere"
+        style: "clean cel-shading comic style, A4 vertical, no text"
+
+  - page: 7
+    title: "Tinh Thần Đoàn Kết"
+    panels:
+      - panel: 1
+        scene_focus: "An and Grandpa Lam walking home together under night sky"
+        setting: "Quiet street at night, small flags still hanging from buildings, gentle breeze, peaceful"
+        action_mood: "Reflective peaceful moment, meaningful connection between generations"
+        camera: "medium shot, eye-level, walking away from camera"
+        lighting: "soft warm street lights creating golden glow, night sky with stars"
+        style: "clean cel-shading comic style, A4 vertical, warm tones, no text"
+      
+      - panel: 2
+        scene_focus: "Close-up of Grandpa's wrinkled hand gently holding An's small hand"
+        setting: "Same quiet street at night"
+        action_mood: "Tender family connection, symbolizing passing down patriotic values between generations"
+        camera: "close-up shot focused on their hands"
+        lighting: "soft warm street light glow"
+        style: "clean cel-shading comic style, A4 vertical, emotional warmth, no text"
+
+  - page: 8
+    title: "Trang Kết"
+    panels:
+      - panel: 1
+        scene_focus: "An and Grandpa Lam standing together looking at inspiring sunrise over Vietnam"
+        setting: "Scenic viewpoint overlooking Vietnam landscape at sunrise, modern city skyline mixed with green rice fields, large Vietnamese flag flying prominently"
+        action_mood: "Hopeful optimistic vision of future, sense of pride and unity, looking forward together"
+        camera: "wide cinematic shot from behind An and Grandpa, slightly low angle showing vast horizon"
+        lighting: "golden hour sunrise with bright warm rays, hopeful atmosphere"
+        style: "clean cel-shading comic style, A4 vertical, inspiring composition, no text"
+
