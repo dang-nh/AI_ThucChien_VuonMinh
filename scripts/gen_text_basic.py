@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-def generate_text(prompt, model="gemini-2.0-flash-exp", max_tokens=2000, temperature=0.7):
+def generate_text(prompt, model="gemini-2.5-flash", max_tokens=2000, temperature=0.7):
     client = OpenAI(
         api_key=os.getenv("THUCCHIEN_API_KEY"),
         base_url=os.getenv("THUCCHIEN_BASE_URL")

@@ -15,7 +15,7 @@ def generate_with_reference(
     prompt,
     reference_image_path,
     output_path="output.png",
-    model="nano-banana"
+    model="gemini-2.5-flash"
 ):
     if not os.path.exists(reference_image_path):
         print(f"❌ Không tìm thấy file reference: {reference_image_path}")

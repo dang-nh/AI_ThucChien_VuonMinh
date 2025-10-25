@@ -11,10 +11,10 @@ def test_connection():
     )
     
     tests = {
-        "Text Generation (Gemini Flash)": "gemini-2.0-flash-exp",
-        "Text Generation (Gemini Pro)": "gemini-1.5-pro-002",
-        "Image Generation (Imagen)": "imagen-3.0-generate-001",
-        "TTS": "google/tts-1"
+        "Text Generation (Gemini Flash)": "gemini-2.5-flash",
+        "Text Generation (Gemini Pro)": "gemini-2.5-pro",
+        "Image Generation (Imagen)": "imagen-4.0-generate-001",
+        "TTS": "gemini-2.5-flash-preview-tts"
     }
     
     for name, model in tests.items():
@@ -38,4 +38,3 @@ def test_connection():
 if __name__ == "__main__":
     print("🔍 Đang kiểm tra kết nối với API...\n")
     test_connection()
-

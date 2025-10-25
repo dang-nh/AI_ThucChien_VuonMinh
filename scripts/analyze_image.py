@@ -23,7 +23,7 @@ def analyze_image(image_path, question="Mô tả chi tiết hình ảnh này"):
     base64_image = encode_image(image_path)
     
     response = client.chat.completions.create(
-        model="gemini-2.0-flash-exp",
+        model="gemini-2.5-flash",
         messages=[
             {
                 "role": "user",

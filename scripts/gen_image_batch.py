@@ -21,7 +21,7 @@ def generate_images_batch(prompts_dict, output_dir="outputs", delay=2):
     for name, prompt in tqdm(prompts_dict.items(), desc="Generating images"):
         try:
             response = client.images.generate(
-                model="imagen-3.0-generate-001",
+                model="imagen-4.0-generate-001",
                 prompt=prompt,
                 n=1,
                 size="1024x1024"

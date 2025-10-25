@@ -9,7 +9,7 @@ load_dotenv()
 def generate_image(
     prompt,
     output_path="output.png",
-    model="imagen-3.0-generate-001",
+    model="imagen-4.0-generate-001",
     size="1024x1024",
     quality="standard"
 ):

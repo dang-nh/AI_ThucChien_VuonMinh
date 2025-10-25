@@ -1,36 +1,45 @@
 import os
-import textwrap
+import base64
+import sys
+from openai import OpenAI
 from dotenv import load_dotenv
-from google import genai
 
 load_dotenv()
 
-API_KEY = os.getenv("GOOGLE_API_KEY")
-if not API_KEY:
-    raise SystemExit("Vui lòng đặt GOOGLE_API_KEY trong .env")
 
-client = genai.Client(api_key=API_KEY)
-
-ROOT_DIR = "/home/team_cv/ntvinh/vtv-app-game"
-IMAGE_FOLDER = os.path.join(ROOT_DIR, "images")
-OUT_DIR = os.path.join(ROOT_DIR, "app")
-os.makedirs(OUT_DIR, exist_ok=True)
-
-image_files = []
-for fn in sorted(os.listdir(IMAGE_FOLDER)):
-    if fn.lower().endswith((".png", ".jpg", ".jpeg", ".webp")):
-        path = os.path.join(IMAGE_FOLDER, fn)
-        print("Uploading", path)
-        uploaded = client.files.upload(file=path)
-        image_files.append((fn, uploaded))
-
-if not image_files:
-    raise SystemExit("Không tìm thấy ảnh trong folder 'images'")
+def encode_image(image_path):
+    with open(image_path, "rb") as f:
+        return base64.b64encode(f.read()).decode("utf-8")
 
 
-image_list_text = "\n".join(f"- {fname}" for fname, _ in image_files)
-prompt = textwrap.dedent(f"""
-You are an expert game developer and web engineer.
+def generate_game_html(
+    image_folder="images",
+    output_path="app/index.html",
+    model="gemini-2.5-flash"
+):
+    if not os.path.exists(image_folder):
+        print(f"❌ Không tìm thấy folder: {image_folder}")
+        return None
+
+    client = OpenAI(
+        api_key=os.getenv("THUCCHIEN_API_KEY"),
+        base_url=os.getenv("THUCCHIEN_BASE_URL")
+    )
+
+    image_files = []
+    for fn in sorted(os.listdir(image_folder)):
+        if fn.lower().endswith((".png", ".jpg", ".jpeg", ".webp")):
+            path = os.path.join(image_folder, fn)
+            image_files.append((fn, path))
+
+    if not image_files:
+        print(f"❌ Không tìm thấy ảnh trong folder '{image_folder}'")
+        return None
+
+    print(f"🎮 Đang tạo game HTML từ {len(image_files)} hình ảnh...")
+
+    image_list_text = "\n".join(f"- {fname}" for fname, _ in image_files)
+    prompt_text = f"""You are an expert game developer and web engineer.
 
 TASK:
 Generate a complete, playable web game (single-file HTML with inline CSS and JS) inspired by the following images:
@@ -54,23 +63,57 @@ EXAMPLES OF GOOD GAME TYPES:
 - aim & click targets,
 - puzzle match or tile flip.
 
-Return only the final HTML file.
-""")
+Return only the final HTML file."""
 
-contents = [prompt] + [uf for _, uf in image_files]
+    content_parts = [{"type": "text", "text": prompt_text}]
 
-print("Requesting Gemini to generate index.html ...")
-resp = client.models.generate_content(
-    model="gemini-2.5-pro",
-    contents=contents
-)
+    for fname, fpath in image_files:
+        print(f"📎 Đang encode: {fname}")
+        base64_image = encode_image(fpath)
+        content_parts.append({
+            "type": "image_url",
+            "image_url": {
+                "url": f"data:image/jpeg;base64,{base64_image}"
+            }
+        })
 
-html_text = resp.text or ""
-if not html_text.strip():
-    raise SystemExit("Gemini trả về rỗng — kiểm tra logs / API key / quota")
+    print(f"🤖 Đang gọi API với model {model}...")
 
-out_path = os.path.join(OUT_DIR, "index.html")
-with open(out_path, "w", encoding="utf-8") as f:
-    f.write(html_text)
+    response = client.chat.completions.create(
+        model=model,
+        messages=[
+            {
+                "role": "user",
+                "content": content_parts
+            }
+        ],
+        max_tokens=16000
+    )
 
-print("Bạn có thể mở file này bằng trình duyệt để chơi locally.")
+    html_text = response.choices[0].message.content
+
+    if not html_text or not html_text.strip():
+        print("❌ API trả về rỗng")
+        return None
+
+    os.makedirs(os.path.dirname(output_path), exist_ok=True)
+    with open(output_path, "w", encoding="utf-8") as f:
+        f.write(html_text)
+
+    print(f"✅ Đã lưu game: {output_path}")
+    print(f"🌐 Mở file bằng trình duyệt để chơi!")
+    return output_path
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        print("Usage: python gen_app_game.py <image_folder> [output_path]")
+        print("\nExample:")
+        print("  python gen_app_game.py images")
+        print("  python gen_app_game.py images game/index.html")
+        sys.exit(1)
+
+    image_folder = sys.argv[1]
+    output_path = sys.argv[2] if len(sys.argv) > 2 else "app/index.html"
+
+    generate_game_html(image_folder, output_path)

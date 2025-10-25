@@ -21,7 +21,7 @@ def generate_audio_batch(texts_dict, output_dir="audio_outputs", voice="alloy", 
             output_path = os.path.join(output_dir, f"{name}.mp3")
             
             response = client.audio.speech.create(
-                model="google/tts-1",
+                model="gemini-2.5-flash-preview-tts",
                 voice=voice,
                 input=text
             )

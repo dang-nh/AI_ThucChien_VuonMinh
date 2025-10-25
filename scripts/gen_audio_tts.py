@@ -9,7 +9,7 @@ def text_to_speech(
     text,
     output_path="output.mp3",
     voice="alloy",
-    model="google/tts-1"
+    model="gemini-2.5-flash-preview-tts"
 ):
     client = OpenAI(
         api_key=os.getenv("THUCCHIEN_API_KEY"),
